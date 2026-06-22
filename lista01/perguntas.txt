@@ -1,0 +1,30 @@
+Qual é a capital de Alagoas?
+Maceió | Aracaju | Recife | Salvador
+Qual estrutura de repetição executa o bloco pelo menos uma vez?
+do-while | while | for | if
+Em Python, qual palavra-chave define uma função?
+def | func | function | define
+Qual operador retorna o resto da divisão inteira?
+% | / | // | *
+Qual tipo de dado representa valores verdadeiro/falso?
+bool | int | str | float
+Qual método de string converte tudo para minúsculas?
+lower() | upper() | strip() | replace()
+Qual biblioteca Python é usada para gerar números aleatórios?
+random | math | os | sys
+O que significa a sigla IFAL?
+Instituto Federal de Alagoas | Instituto Federal de Alfenas | Instituto Federal do Acre | Instituto Federal do Amapá
+Qual estrutura de dados usa chave-valor?
+dicionário | lista | tupla | conjunto
+Qual exceção ocorre ao dividir um número por zero?
+ZeroDivisionError | ValueError | TypeError | IndexError
+Quantos lados tem um triângulo?
+3 | 4 | 5 | 6
+Qual função converte uma string para número inteiro em Python?
+int() | float() | str() | bool()
+O que a função len() retorna para uma string?
+O número de caracteres | O número de palavras | O primeiro caractere | O último caractere
+Qual o símbolo usado para comentário de uma linha em Python?
+# | // | /* | --
+Em qual ano Alagoas tornou-se capitania independente?
+1817 | 1800 | 1822 | 1750
