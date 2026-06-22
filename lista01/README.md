@@ -37,10 +37,12 @@ mensagem amigável.
 
 ### (Função específica) — Escolha do modo
 
-Solicite ao usuário escolher entre: **1)** responder as perguntas em ordem
-aleatória (usar o módulo `random`); **2)** responder na ordem do arquivo. Se
-digitar um valor diferente de 1 e 2, encerrar o programa. Se for digitado algo
-que não seja número, a exceção deve ser tratada para não quebrar o jogo.
+Solicite ao usuário escolher entre:
+
+1. responder as perguntas em ordem aleatória (usar o módulo `random`);
+2. responder na ordem do arquivo. Se digitar um valor diferente de 1 e 2,
+   encerrar o programa. Se for digitado algo que não seja número, a exceção deve
+   ser tratada para não quebrar o jogo.
 
 ### (Função específica) — Aplicar uma pergunta
 
